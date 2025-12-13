@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KPZ_LB_1", "KPZ_LB_1\KPZ_LB_1.csproj", "{01E6E396-92D4-4774-B7F5-68FD804A311D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{01E6E396-92D4-4774-B7F5-68FD804A311D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01E6E396-92D4-4774-B7F5-68FD804A311D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01E6E396-92D4-4774-B7F5-68FD804A311D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01E6E396-92D4-4774-B7F5-68FD804A311D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAB145D7-2936-4295-8387-055A8CBEA6B5}
+	EndGlobalSection
+EndGlobal
