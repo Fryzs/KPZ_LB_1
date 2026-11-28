@@ -28,6 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
+            lblLog = new System.Windows.Forms.Label();
+            lblRace = new System.Windows.Forms.Label();
+            lblClass = new System.Windows.Forms.Label();
             comboBox1 = new ComboBox();
             comboBox2 = new ComboBox();
             button1 = new Button();
@@ -38,25 +41,25 @@
             // 
             comboBox1.FormattingEnabled = true;
             comboBox1.Items.AddRange(new object[] { "Mage", "Warrior", "Archer" });
-            comboBox1.Location = new Point(101, 125);
+            comboBox1.Location = new System.Drawing.Point(20, 40);
             comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(121, 23);
+            comboBox1.Size = new System.Drawing.Size(200, 23);
             comboBox1.TabIndex = 0;
             // 
             // comboBox2
             // 
             comboBox2.FormattingEnabled = true;
             comboBox2.Items.AddRange(new object[] { "Human", "Elf", "Orc" });
-            comboBox2.Location = new Point(275, 125);
+            comboBox2.Location = new System.Drawing.Point(240, 40);
             comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(121, 23);
+            comboBox2.Size = new System.Drawing.Size(200, 23);
             comboBox2.TabIndex = 1;
             // 
             // button1
             // 
-            button1.Location = new Point(206, 202);
+            button1.Location = new System.Drawing.Point(460, 37);
             button1.Name = "button1";
-            button1.Size = new Size(75, 23);
+            button1.Size = new System.Drawing.Size(160, 30);
             button1.TabIndex = 2;
             button1.Text = "Створити";
             button1.UseVisualStyleBackColor = true;
@@ -64,18 +67,48 @@
             // 
             // textBox1
             // 
-            textBox1.Location = new Point(554, 150);
+            textBox1.Location = new System.Drawing.Point(20, 106);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
+            textBox1.BackColor = System.Drawing.Color.White;
+            textBox1.ReadOnly = true;
+            textBox1.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left | System.Windows.Forms.AnchorStyles.Right;
             textBox1.ScrollBars = ScrollBars.Vertical;
-            textBox1.Size = new Size(150, 132);
+            textBox1.Size = new System.Drawing.Size(600, 234);
             textBox1.TabIndex = 3;
+            // 
+            // lblClass
+            // 
+            lblClass.AutoSize = true;
+            lblClass.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            lblClass.Location = new System.Drawing.Point(20, 18);
+            lblClass.Name = "lblClass";
+            lblClass.Text = "Клас героя";
+            // 
+            // lblRace
+            // 
+            lblRace.AutoSize = true;
+            lblRace.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            lblRace.Location = new System.Drawing.Point(240, 18);
+            lblRace.Name = "lblRace";
+            lblRace.Text = "Раса";
+            // 
+            // lblLog
+            // 
+            lblLog.AutoSize = true;
+            lblLog.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+            lblLog.Location = new System.Drawing.Point(20, 84);
+            lblLog.Name = "lblLog";
+            lblLog.Text = "Створені герої";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new System.Drawing.Size(640, 360);
+            Controls.Add(lblLog);
+            Controls.Add(lblRace);
+            Controls.Add(lblClass);
             Controls.Add(textBox1);
             Controls.Add(button1);
             Controls.Add(comboBox2);
@@ -87,6 +120,9 @@
         }
 
         #endregion
+        private System.Windows.Forms.Label lblLog;
+        private System.Windows.Forms.Label lblRace;
+        private System.Windows.Forms.Label lblClass;
 
         private ComboBox comboBox1;
         private ComboBox comboBox2;
