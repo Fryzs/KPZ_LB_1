@@ -14,7 +14,7 @@ namespace KPZ_LB_1.Archer
             HP = 100;
             Damage = 22;
         }
-        public override void Attack() => Console.WriteLine($"Human Archer shoots an arrow! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Human Archer shoots an arrow! (HP: {HP}, Damage: {Damage})";
     }
 
 }

@@ -14,7 +14,7 @@ namespace KPZ_LB_1.Warrior
             HP = 130;
             Damage = 20;
         }
-        public override void Attack() => Console.WriteLine($"Human Warrior swings a sword! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Human Warrior swings a sword! (HP: {HP}, Damage: {Damage})";
     }
 
 }

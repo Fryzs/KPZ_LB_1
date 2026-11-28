@@ -15,6 +15,6 @@ namespace KPZ_LB_1.Warrior
             HP = 150;
             Damage = 28;
         }
-        public override void Attack() => Console.WriteLine($"Orc Warrior crushes enemies! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Orc Warrior crushes enemies! (HP: {HP}, Damage: {Damage})";
     }
 }

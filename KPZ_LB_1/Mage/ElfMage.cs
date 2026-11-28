@@ -15,7 +15,7 @@ namespace KPZ_LB_1.Mage
             HP = 70;
             Damage = 35;
         }
-        public override void Attack() => Console.WriteLine($"Elf Mage launches fireball! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Elf Mage launches fireball! (HP: {HP}, Damage: {Damage})";
     }
 
 }

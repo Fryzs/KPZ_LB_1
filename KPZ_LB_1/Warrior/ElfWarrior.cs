@@ -14,6 +14,6 @@ namespace KPZ_LB_1.Warrior
             HP = 100;
             Damage = 25;
         }
-        public override void Attack() => Console.WriteLine($"Elf Warrior slashes gracefully! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Elf Warrior slashes gracefully! (HP: {HP}, Damage: {Damage})";
     }
 }

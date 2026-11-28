@@ -1,18 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace KPZ_LB_1.Races
+﻿namespace KPZ_LB_1.Races
 {
-    class Orc
+    class Orc : Hero
     {
-        public int HP { get; set; }
-        public int Damage { get; set; }
-        public virtual void Attack()
-        {
-            Console.WriteLine("Orc attacks!");
-        }
+        public override string Attack() => "Orc attacks!";
     }
 }

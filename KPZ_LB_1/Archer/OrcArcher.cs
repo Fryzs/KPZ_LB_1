@@ -14,6 +14,6 @@ namespace KPZ_LB_1.Archer
             HP = 120;
             Damage = 20;
         }
-        public override void Attack() => Console.WriteLine($"Orc Archer launches a brutal arrow! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Orc Archer launches a brutal arrow! (HP: {HP}, Damage: {Damage})";
     }
 }

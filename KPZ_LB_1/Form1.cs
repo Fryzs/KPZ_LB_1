@@ -1,6 +1,5 @@
-using KPZ_LB_1.Factory;
+﻿using KPZ_LB_1.Factory;
 using KPZ_LB_1.Races;
-using System.Diagnostics;
 
 namespace KPZ_LB_1
 {
@@ -9,48 +8,41 @@ namespace KPZ_LB_1
         public Form1()
         {
             InitializeComponent();
+            comboBox1.SelectedIndex = 0;
+            comboBox2.SelectedIndex = 0;
         }
 
-        private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
+        private static HeroFactory? CreateFactory(string type) => type switch
         {
+            "Mage" => new MageFactory(),
+            "Warrior" => new WarriorFactory(),
+            "Archer" => new ArcherFactory(),
+            _ => null,
+        };
 
-        }
+        private static Hero? CreateHero(HeroFactory factory, string race) => race switch
+        {
+            "Human" => factory.CreateHuman(),
+            "Elf" => factory.CreateElf(),
+            "Orc" => factory.CreateOrc(),
+            _ => null,
+        };
 
         private void button1_Click(object sender, EventArgs e)
         {
-           string type = comboBox1.SelectedItem.ToString();
-           string race = comboBox2.SelectedItem.ToString();
-
-
-            HeroFactory factory = null;
-
-            if (type == "Mage")
-                factory = new MageFactory();
-            else if (type == "Warrior")
-                factory = new WarriorFactory();
-            else if (type == "Archer")
-                factory = new ArcherFactory();
-
-        
-            if (race == "Human")
+            // Раніше без вибраного класу чи раси програма падала (NullReferenceException).
+            var type = comboBox1.SelectedItem as string;
+            var race = comboBox2.SelectedItem as string;
+            var factory = type == null ? null : CreateFactory(type);
+            var hero = factory == null || race == null ? null : CreateHero(factory, race);
+            if (hero == null)
             {
-                Human h = factory.CreateHuman();
-                textBox1.AppendText($"�������� {race} {type}: HP={h.HP}, Damage={h.Damage}\r\n");
-                h.Attack();
-            }
-            else if (race == "Elf")
-            {
-                Elf elf = factory.CreateElf();
-                textBox1.AppendText($"�������� {race} {type}: HP={elf.HP}, Damage={elf.Damage}\r\n");
-                elf.Attack();
-            }
-            else if (race == "Orc")
-            {
-                Orc o = factory.CreateOrc();
-                textBox1.AppendText($"�������� {race} {type}: HP={o.HP}, Damage={o.Damage}\r\n");
-                o.Attack();
+                MessageBox.Show(this, "Оберіть клас і расу героя.", "Герой", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
             }
 
+            textBox1.AppendText($"Створено {race} {type}: HP={hero.HP}, Damage={hero.Damage}{Environment.NewLine}");
+            textBox1.AppendText($"  {hero.Attack()}{Environment.NewLine}");
         }
     }
 }

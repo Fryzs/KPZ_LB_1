@@ -14,6 +14,6 @@ namespace KPZ_LB_1.Mage
             HP = 90;
             Damage = 25;
         }
-        public override void Attack() => Console.WriteLine($"Human Mage casts a spell! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Human Mage casts a spell! (HP: {HP}, Damage: {Damage})";
     }
 }

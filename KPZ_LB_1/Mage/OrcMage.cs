@@ -14,6 +14,6 @@ namespace KPZ_LB_1.Mage
             HP = 100;
             Damage = 30;
         }
-        public override void Attack() => Console.WriteLine($"Orc Mage uses dark magic! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Orc Mage uses dark magic! (HP: {HP}, Damage: {Damage})";
     }
 }

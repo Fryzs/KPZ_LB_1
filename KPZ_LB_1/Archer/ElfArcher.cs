@@ -14,6 +14,6 @@ namespace KPZ_LB_1.Archer
             HP = 85;
             Damage = 27;
         }
-        public override void Attack() => Console.WriteLine($"Elf Archer fires a precise shot! (HP: {HP}, Damage: {Damage})");
+        public override string Attack() => $"Elf Archer fires a precise shot! (HP: {HP}, Damage: {Damage})";
     }
 }
