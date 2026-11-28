@@ -81,7 +81,7 @@
             Controls.Add(comboBox2);
             Controls.Add(comboBox1);
             Name = "Form1";
-            Text = "Form1";
+            Text = "Створення героїв";
             ResumeLayout(false);
             PerformLayout();
         }

@@ -8,6 +8,7 @@ namespace KPZ_LB_1
         public Form1()
         {
             InitializeComponent();
+            UiTheme.Theme.Apply(this);
             comboBox1.SelectedIndex = 0;
             comboBox2.SelectedIndex = 0;
         }
